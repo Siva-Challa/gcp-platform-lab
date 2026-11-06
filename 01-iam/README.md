@@ -3,4 +3,4 @@
 
    1. [Console](1-console.md)
    2. [gcloud CLI](2-gcloud.md)
-   3. Terraform (coming next)
+   3. [Terraform](3-terraform/README.md)
