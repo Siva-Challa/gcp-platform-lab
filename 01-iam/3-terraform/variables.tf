@@ -9,3 +9,9 @@ variable "region" {
   default     = "australia-southeast2"
   description = "GCP Region"
 }
+
+variable "mail" {
+  type        = string
+  default     = "user:spani999@gmail.com"
+  description = "user mail id"
+}
