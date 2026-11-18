@@ -14,5 +14,5 @@ resource "google_project_iam_custom_role" "gcp_custom_role_tf" {
 resource "google_project_iam_member" "my_gcp_user_tf" {
   project = var.project_id
   role    = google_project_iam_custom_role.gcp_custom_role_tf.name
-  member  = "user:spani999@gmail.com"
+  member  = var.mail
 }
