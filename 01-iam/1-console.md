@@ -17,7 +17,7 @@ IAM is almost entirely about authorization: **who** (principal) can do **what** 
 
 **IAM & Admin → IAM** shows every principal with access to the project and the roles they hold.
 
-![IAM & Admin menu and the project's permissions](image.png)
+![IAM & Admin menu and the project's permissions](01-iam/img/image.png)
 
 ## 1. Grant a principal a role on the project
 
@@ -28,7 +28,7 @@ In GCP you don't create users in IAM. Users are existing Google accounts. You **
 3. Under **Assign roles**, choose a role (I used the basic **Viewer** role).
 4. Click **Save**.
 
-![Grant access panel: principal and role](image-1.png)
+![Grant access panel: principal and role](01-iam/img/image-1.png)
 
 > Basic roles (Owner, Editor, Viewer) cover every service in the project, so they're discouraged for real use. Prefer predefined or custom roles.
 
@@ -38,11 +38,11 @@ When no predefined role fits, you can build your own from individual permissions
 
 1. Go to **IAM & Admin → Roles** and click **Create custom role**.
 
-   ![Roles page: Create custom role](image-2.png)
+   ![Roles page: Create custom role](01-iam/img/image-2.png)
 
 2. Fill in the **title**, **description**, **ID** and **role launch stage**, then click **Add permissions** and pick the permissions the role needs.
 
-   ![Create role form with one permission added](image-3.png)
+   ![Create role form with one permission added](01-iam/img/image-3.png)
 
 3. Click **Create**.
 
@@ -50,11 +50,11 @@ When no predefined role fits, you can build your own from individual permissions
 
 1. On the IAM page, find the principal and click the **pencil** icon to edit their access.
 
-   ![Edit access for an existing principal](image-5.png)
+   ![Edit access for an existing principal](01-iam/img/image-5.png)
 
 2. Click **Add another role**, choose the custom role you created, and click **Save**.
 
-   ![Add another role](image-6.png)
+   ![Add another role](01-iam/img/image-6.png)
 
 The principal now has every permission in that role.
 
