@@ -44,15 +44,32 @@ Once the machine configuration is set, choose the boot image and disk. Here I ch
 Configure the firewall options to allow or block traffic to the VM.
 
 ![alt text](02-compute/image-5.png)
-## 6. Create the VM
+## 6. Add the startup script
 
-Click **Create** at the bottom and wait for the VM to finish provisioning.
+Under **Advanced options → Management → Automation**, paste the startup script. It runs as root on **every** boot, not only the first.
+
+![alt text](02-compute/image-9.png)
+
+## 7. Create the VM
+
+Click **Create** and wait for the VM to finish provisioning.
+
 ![alt text](02-compute/image-6.png)
-## 7. Manage the VM
+
+
+## 8. Test nginx in the browser
+
+Open `http://<EXTERNAL_IP>` and confirm the nginx welcome page loads. This proves nginx is running and the port-80 firewall rule works.
+
+![alt text](02-compute/image-10.png)
+
+## 9. Manage the VM
 
 From the **⋮ More actions** menu you can stop, suspend, reset, start and more.
 ![alt text](02-compute/image-7.png)
-## 8. Clean up
+## 10. Clean up
 
 Delete the VM from **More actions → Delete** so it stops billing.
 ![alt text](02-compute/image-8.png)
+
+
