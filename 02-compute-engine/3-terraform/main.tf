@@ -77,7 +77,8 @@ resource "google_compute_instance" "web_server" {
 
   tags = ["web"]
 
-  metadata_startup_script = file("${path.module}/../startup.sh")
+  metadata = { startup-script = file("${path.module}/../startup.sh") }
+  //metadata_startup_script = file("${path.module}/../startup.sh")
 
   service_account {
     # Google recommends custom service accounts that have cloud-platform scope and permissions granted via IAM Roles.
