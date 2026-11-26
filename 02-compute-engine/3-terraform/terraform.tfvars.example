@@ -1,2 +1,2 @@
-project_id = "my-gcp-learning-513702"
+project_id = "<your-project-id>"
 region     = "australia-southeast2"
