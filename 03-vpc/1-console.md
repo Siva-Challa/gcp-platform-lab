@@ -52,14 +52,16 @@ In the same form, or later under the VPC's **Subnets** tab:
 - Name `web-subnet`, region **`australia-southeast2`**, IPv4 range **`10.10.0.0/24`**
 - **Private Google Access: Off** (it's turned on in drill 4)
 
-<!-- TODO screenshot: img/subnet-pga.png, the web-subnet row with Private Google Access -->
+
+![alt text](img/subnet-pga.png)
 
 ### 3. Firewall rule for IAP SSH
 **VPC network → Firewall → Create firewall rule**
 - Name `allow-ssh-iap`, **Network: `lab-vpc`** (the dropdown defaults to `default`, so check it)
 - Ingress, allow, TCP **22**, source **`35.235.240.0/20`** (IAP's range), target tag **`web`**
 
-<!-- TODO screenshot: img/firewall-lab-vpc.png, rules filtered to lab-vpc -->
+
+![alt text](img/firewall-lab-vpc.png)
 
 ### 4. Service account
 `vm-web-sa` with **Logs Writer** only (IAM & Admin → Service Accounts).
@@ -82,8 +84,8 @@ In the same form, or later under the VPC's **Subnets** tab:
 
 The checked command contained `--zone=australia-southeast2-a`, `--machine-type=e2-micro`, `subnet=web-subnet,no-address`, `--tags=web`, `--service-account=vm-web-sa@…`, `--scopes=…/cloud-platform`, an `ubuntu-minimal-2404-noble` image, and no `disk-resource-policy` or Ops Agent policy.
 
-<!-- TODO screenshot: img/vm-no-external-ip.png, VM details showing External IP: None and tag web -->
 
+![alt text](img/vm-no-external-ip.png)
 ---
 
 ## Break-it drills
@@ -117,8 +119,8 @@ $ sudo journalctl -u google-startup-scripts.service --no-pager | tail
 
 **Fix:** **Network services → Cloud NAT → Create**: `lab-nat`, network `lab-vpc`, region `australia-southeast2`, **new Cloud Router `lab-router`**, all subnets, automatic IPs.
 
-<!-- TODO screenshot: img/cloud-nat.png, the lab-nat gateway page -->
 
+![alt text](img/cloud-nat.png)
 **After**: re-run the script without recreating the VM:
 
 ```text
