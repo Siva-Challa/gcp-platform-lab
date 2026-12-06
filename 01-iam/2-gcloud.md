@@ -20,7 +20,7 @@ gcloud projects add-iam-policy-binding $P \
 
 gcloud prints the whole updated policy:
 
-![Policy after adding a Viewer binding](image-4.png)
+![Policy after adding a Viewer binding](01-iam/img/image-4.png)
 
 > **Gotcha:** the principal must be a real Google account. With an address that isn't one, the command fails with `INVALID_ARGUMENT: User ... does not exist`.
 
@@ -37,7 +37,7 @@ gcloud iam roles create SivaRole \
   --stage="GA"
 ```
 
-![Custom role created](image-8.png)
+![Custom role created](01-iam/img/image-8.png)
 
 > **Title vs ID:** `gcloud` works with the role **ID**, not its title. A role I created in the console has the title `SampleRole` but the ID `CustomRole937` (the console generated it). `gcloud iam roles delete SampleRole` failed with `NOT_FOUND`. List both with:
 >
