@@ -1,6 +1,5 @@
 variable "project_id" {
   type        = string
-  default     = "my-gcp-learning-513702"
   description = "GCP Project ID"
 }
 
@@ -12,6 +11,5 @@ variable "region" {
 
 variable "mail" {
   type        = string
-  default     = "user:spani999@gmail.com"
   description = "user mail id"
 }
